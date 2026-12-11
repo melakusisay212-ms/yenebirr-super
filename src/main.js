@@ -594,6 +594,7 @@ function fillStaticIcons() {
     setIconCircle("setGregIc", "calendar", "#4C7CE0"),
     setIconCircle("setExportIc", "download", "#1F6E43"),
     setIconCircle("setImportIc", "refresh", "#4C7CE0"),
+    fillIconBtn("importBtn2", "refresh", 15),
     setIconCircle("setClearIc", "refresh", "#C9971A"),
     setIconCircle("setResetIc", "refresh", "#B0432F"));
 }
